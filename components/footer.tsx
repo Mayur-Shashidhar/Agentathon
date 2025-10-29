@@ -1,11 +1,13 @@
 import { Github, Linkedin, Twitter } from "lucide-react"
+import FadeInSection from "@/components/fade-in-section"
 
 export default function Footer() {
   return (
     <footer className="py-12 bg-gradient-to-br from-black via-orange-950/20 to-black border-t border-primary/30">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
-          <div className="liquid-glass rounded-2xl p-8 border-primary/20">
+          <FadeInSection>
+            <div className="liquid-glass rounded-2xl p-8 border-primary/20">
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="text-center md:text-left">
                 <h3 className="text-2xl font-bold mb-2">
@@ -49,6 +51,7 @@ export default function Footer() {
               <p className="text-white/70">© 2025 Encode AI. All rights reserved.</p>
             </div>
           </div>
+          </FadeInSection>
         </div>
       </div>
     </footer>

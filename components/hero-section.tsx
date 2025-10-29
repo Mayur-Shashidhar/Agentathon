@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { Calendar, MapPin } from "lucide-react"
+import TextReveal from "@/components/text-reveal"
 
 export default function HeroSection() {
   return (
@@ -13,13 +14,15 @@ export default function HeroSection() {
       <div className="container mx-auto px-4 relative z-10 text-center">
         <div className="max-w-5xl mx-auto space-y-8">
           <div className="space-y-4">
-            <p className="text-primary text-lg font-medium tracking-wide">Encode AI Presents</p>
-            <h1 className="text-6xl md:text-8xl font-bold text-balance leading-tight">
+            <p className="text-primary text-lg font-medium tracking-wide animate-fade-in">Encode AI Presents</p>
+            <h1 className="text-6xl md:text-8xl font-bold text-balance leading-tight animate-fade-in-up">
               <span className="text-primary orange-glow">Agentathon</span>
             </h1>
-            <p className="text-3xl md:text-4xl text-primary/80 font-light text-balance">
-              The MCP + Agentic AI Hackathon
-            </p>
+            <TextReveal 
+              text="India's First MCP + Agent Hackathon"
+              className="text-3xl md:text-4xl text-primary/80 font-light"
+              delay={300}
+            />
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 text-lg">
@@ -41,7 +44,7 @@ export default function HeroSection() {
               className="bg-primary hover:bg-primary/90 text-white text-lg px-8 py-6 rounded-full shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105"
               asChild
             >
-              <a href="#register">Register Your Team Now</a>
+              <a href="https://forms.gle/gYVheLogyZCHaQhG7" target="_blank" rel="noopener noreferrer">Register Your Team Now</a>
             </Button>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import { Clock } from "lucide-react"
+import FadeInSection from "@/components/fade-in-section"
 
 export default function TimelineSection() {
   const timeline = {
@@ -36,16 +37,17 @@ export default function TimelineSection() {
     <section id="timeline" className="py-24 bg-gradient-to-br from-orange-950/20 via-black to-black">
       <div className="container mx-auto px-4">
         <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-16">
+          <FadeInSection className="text-center mb-16">
             <h2 className="text-5xl font-bold mb-4 text-white">
               Event <span className="text-primary orange-glow">Timeline</span>
             </h2>
             <p className="text-xl text-white/70">30 hours of non-stop innovation</p>
-          </div>
+          </FadeInSection>
 
           <div className="space-y-12">
             {/* Day 1 */}
-            <div>
+            <FadeInSection delay={100}>
+              <div>
               <div className="flex items-center gap-3 mb-6">
                 <div className="px-4 py-2 rounded-full bg-primary text-white font-semibold">Day 1</div>
                 <h3 className="text-2xl font-bold text-white">November 8, 2025</h3>
@@ -66,9 +68,11 @@ export default function TimelineSection() {
                 ))}
               </div>
             </div>
+            </FadeInSection>
 
             {/* Day 2 */}
-            <div>
+            <FadeInSection delay={200}>
+              <div>
               <div className="flex items-center gap-3 mb-6">
                 <div className="px-4 py-2 rounded-full bg-primary text-white font-semibold">Day 2</div>
                 <h3 className="text-2xl font-bold text-white">November 9, 2025</h3>
@@ -89,9 +93,11 @@ export default function TimelineSection() {
                 ))}
               </div>
             </div>
+            </FadeInSection>
 
             {/* Post-Hackathon */}
-            <div>
+            <FadeInSection delay={300}>
+              <div>
               <div className="flex items-center gap-3 mb-6">
                 <div className="px-4 py-2 rounded-full bg-primary/20 border border-primary text-primary font-semibold">
                   Post-Hackathon
@@ -114,6 +120,7 @@ export default function TimelineSection() {
                 ))}
               </div>
             </div>
+            </FadeInSection>
           </div>
         </div>
       </div>

@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { Users, Calendar, Trophy, Zap } from "lucide-react"
+import FadeInSection from "@/components/fade-in-section"
 
 export default function RegistrationSection() {
   return (
@@ -11,14 +12,15 @@ export default function RegistrationSection() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
+          <FadeInSection className="text-center mb-12">
             <h2 className="text-5xl font-bold mb-4">
               <span className="text-primary orange-glow">Register Now</span>
             </h2>
             <p className="text-xl text-primary/80">Secure your spot in the ultimate AI hackathon experience</p>
-          </div>
+          </FadeInSection>
 
-          <div className="liquid-glass rounded-3xl p-8 md:p-12 mb-8">
+          <FadeInSection delay={200}>
+            <div className="liquid-glass rounded-3xl p-8 md:p-12 mb-8">
             <div className="grid md:grid-cols-2 gap-8 mb-10">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-xl bg-primary/10 border border-primary/20">
@@ -67,19 +69,22 @@ export default function RegistrationSection() {
                 className="bg-primary hover:bg-primary/90 text-white text-lg px-12 py-6 rounded-full shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105"
                 asChild
               >
-                <a href="https://forms.google.com/your-form-link" target="_blank" rel="noopener noreferrer">
+                <a href="https://forms.gle/gYVheLogyZCHaQhG7" target="_blank" rel="noopener noreferrer">
                   Register Your Team
                 </a>
               </Button>
               <p className="text-sm text-muted-foreground mt-4">Click to fill out the registration form</p>
             </div>
           </div>
+          </FadeInSection>
 
-          <div className="text-center">
-            <p className="text-primary/70">
-              Registration closes on <span className="font-semibold text-primary">November 7, 2025</span>
-            </p>
-          </div>
+          <FadeInSection delay={400}>
+            <div className="text-center">
+              <p className="text-primary/70">
+                Registration closes on <span className="font-semibold text-primary">November 7, 2025</span>
+              </p>
+            </div>
+          </FadeInSection>
         </div>
       </div>
     </section>

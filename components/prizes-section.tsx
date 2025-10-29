@@ -1,4 +1,5 @@
 import { Trophy, Award, Medal } from "lucide-react"
+import FadeInSection from "@/components/fade-in-section"
 
 export default function PrizesSection() {
   const prizes = [
@@ -37,33 +38,35 @@ export default function PrizesSection() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
+          <FadeInSection className="text-center mb-16">
             <h2 className="text-5xl font-bold mb-4">
               <span className="text-primary orange-glow">Prizes</span>
             </h2>
             <p className="text-3xl font-bold text-white mb-2">Total Prize Pool</p>
             <p className="text-6xl font-bold text-primary orange-glow">₹50,000</p>
-          </div>
+          </FadeInSection>
 
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {prizes.map((prize, index) => {
               const Icon = prize.icon
               return (
-                <div
-                  key={index}
-                  className={`liquid-glass rounded-2xl p-8 text-center hover:scale-[1.05] transition-all duration-300 border-primary/30`}
-                >
-                  <div className={`inline-flex p-4 rounded-2xl ${prize.bgColor} border ${prize.borderColor} mb-4`}>
-                    <Icon className={`w-12 h-12 ${prize.color}`} />
+                <FadeInSection key={index} delay={index * 100}>
+                  <div
+                    className={`liquid-glass rounded-2xl p-8 text-center hover:scale-[1.05] transition-all duration-300 border-primary/30`}
+                  >
+                    <div className={`inline-flex p-4 rounded-2xl ${prize.bgColor} border ${prize.borderColor} mb-4`}>
+                      <Icon className={`w-12 h-12 ${prize.color}`} />
+                    </div>
+                    <h3 className="text-2xl font-bold mb-2 text-white">{prize.place}</h3>
+                    <p className={`text-4xl font-bold ${prize.color} mb-4`}>{prize.amount}</p>
                   </div>
-                  <h3 className="text-2xl font-bold mb-2 text-white">{prize.place}</h3>
-                  <p className={`text-4xl font-bold ${prize.color} mb-4`}>{prize.amount}</p>
-                </div>
+                </FadeInSection>
               )
             })}
           </div>
 
-          <div className="liquid-glass rounded-2xl p-8 border-primary/20">
+          <FadeInSection delay={300}>
+            <div className="liquid-glass rounded-2xl p-8 border-primary/20">
             <h3 className="text-2xl font-semibold mb-6 text-center text-white">Certifications</h3>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="text-center p-6 rounded-xl bg-primary/5 border border-primary/20">
@@ -76,6 +79,7 @@ export default function PrizesSection() {
               </div>
             </div>
           </div>
+          </FadeInSection>
         </div>
       </div>
     </section>

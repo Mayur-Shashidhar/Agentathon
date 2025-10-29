@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Send } from "lucide-react"
+import FadeInSection from "@/components/fade-in-section"
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -33,14 +34,15 @@ export default function ContactSection() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-12">
+          <FadeInSection className="text-center mb-12">
             <h2 className="text-5xl font-bold mb-4 text-white">
               Get in <span className="text-primary orange-glow">Touch</span>
             </h2>
             <p className="text-xl text-white/70">Have questions? We'd love to hear from you.</p>
-          </div>
+          </FadeInSection>
 
-          <form onSubmit={handleSubmit} className="liquid-glass rounded-2xl p-8 space-y-6 border-primary/20">
+          <FadeInSection delay={200}>
+            <form onSubmit={handleSubmit} className="liquid-glass rounded-2xl p-8 space-y-6 border-primary/20">
             <div className="space-y-2">
               <Label htmlFor="name" className="text-white">
                 Name
@@ -91,15 +93,18 @@ export default function ContactSection() {
               Send Message
             </Button>
           </form>
+          </FadeInSection>
 
-          <div className="mt-8 text-center">
-            <p className="text-white/70">
-              Or reach us directly at{" "}
-              <a href="mailto:encodeai@pes.edu" className="text-primary hover:underline">
-                encodeai@pes.edu
-              </a>
-            </p>
-          </div>
+          <FadeInSection delay={400}>
+            <div className="mt-8 text-center">
+              <p className="text-white/70">
+                Or reach us directly at{" "}
+                <a href="mailto:encodeai@pes.edu" className="text-primary hover:underline">
+                  encodeai@pes.edu
+                </a>
+              </p>
+            </div>
+          </FadeInSection>
         </div>
       </div>
     </section>
